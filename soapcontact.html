@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PureGlow Soaps | Contact Us</title>
+
+<style>
+/* ===== Global Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-image: url('https://images.pexels.com/photos/8624624/pexels-photo-8624624.jpeg');
+  background-size: contain;
+}
+
+/* ===== Section Layout ===== */
+.contact-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+}
+
+.contact-container {
+  width: 100%;
+  color:#fff;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+/* ===== Left Content ===== */
+.contact-left h2 {
+  color:#fff;
+  font-size: 44px;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.contact-left p {
+  color:#fff;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.contact-details div {
+  margin-bottom: 22px;
+  color:#fff;
+}
+
+.contact-details .label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #8a8a95;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* ===== Glassmorphism Form ===== */
+.contact-form {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 45px;
+  border-radius: 22px;
+  position: relative;
+}
+
+/* ===== Form Fields ===== */
+.form-group {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 15px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: transparent;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group textarea {
+  resize: none;
+}
+
+/* Floating Label */
+.form-group label {
+  position: absolute;
+  left: 14px;
+  top: 15px;
+  font-size: 14px;
+  color: #9a9aa6;
+  pointer-events: none;
+  transition: 0.3s ease;
+  background: #141419;
+  padding: 0 6px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.1);
+}
+
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label,
+.form-group textarea:focus + label,
+.form-group textarea:not(:placeholder-shown) + label {
+  top: -9px;
+  font-size: 11px;
+  color: #ffffff;
+}
+
+/* ===== Error Message ===== */
+.error-msg {
+  color: #ff6b6b;
+  font-size: 12px;
+  margin-top: 6px;
+  display: none;
+}
+
+/* ===== Button ===== */
+.btn-submit {
+  position: relative;
+  width: 100%;
+  padding: 15px;
+  border-radius: 14px;
+  border: none;
+  background: #ffffff;
+  color: #111;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.btn-submit:hover {
+  transform: translateY(-3px);
+}
+
+.btn-glow {
+  position: absolute;
+  width: 140%;
+  height: 140%;
+  background: radial-gradient(circle, rgba(255,255,255,0.45) 0%, transparent 60%);
+  top: -20%;
+  left: -20%;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.btn-submit:hover .btn-glow {
+  opacity: 1;
+}
+
+/* ===== Success Message ===== */
+.form-success {
+  margin-top: 18px;
+  color: #7CFFB2;
+  font-size: 14px;
+  display: none;
+  text-align: center;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .contact-left {
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    
+    <div class="contact-left">
+      <h2>Contact Us</h2>
+      <p>Questions about sizing, styling, or your order? Our fashion concierge team is ready to assist you.</p>
+
+      <div class="contact-details">
+        <div>
+          <span class="label">Email</span>
+          <span>pureglowsoap@gmail.com</span>
+        </div>
+        <div>
+          <span class="label">Phone</span>
+          <span>+234 908 036 4637</span>
+        </div>
+        <div>
+          <span class="label">Studios</span>
+          <span>Lagos · Ogun · Akwa Ibom</span>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm" novalidate>
+      <div class="form-group">
+        <input type="text" id="name" placeholder=" " required />
+        <label for="name">Full Name</label>
+        <span class="error-msg">Please enter your name</span>
+      </div>
+
+      <div class="form-group">
+        <input type="email" id="email" placeholder=" " required />
+        <label for="email">Email Address</label>
+        <span class="error-msg">Enter a valid email</span>
+      </div>
+
+      <div class="form-group">
+        <textarea id="message" rows="4" placeholder=" " required></textarea>
+        <label for="message">Your Message</label>
+        <span class="error-msg">Message cannot be empty</span>
+      </div>
+
+      <button type="submit" class="btn-submit">
+        Send Message
+        <span class="btn-glow"></span>
+      </button>
+
+      <p class="form-success" id="formSuccess">✨ Message sent. We’ll be in touch soon.</p>
+    </form>
+
+  </div>
+</section>
+
+<script>
+const form = document.getElementById("contactForm");
+const successMsg = document.getElementById("formSuccess");
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  let valid = true;
+
+  const name = document.getElementById("name");
+  const email = document.getElementById("email");
+  const message = document.getElementById("message");
+
+  validate(name, name.value.trim() !== "");
+  validate(email, /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email.value));
+  validate(message, message.value.trim() !== "");
+
+  if (validForm()) {
+    successMsg.style.display = "block";
+    form.reset();
+  }
+
+  function validate(field, condition) {
+    const error = field.parentElement.querySelector(".error-msg");
+    if (!condition) {
+      error.style.display = "block";
+      field.style.borderColor = "#ff6b6b";
+      valid = false;
+    } else {
+      error.style.display = "none";
+      field.style.borderColor = "rgba(255,255,255,0.18)";
+    }
+  }
+
+  function validForm() {
+    return (
+      name.value.trim() !== "" &&
+      /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email.value) &&
+      message.value.trim() !== ""
+    );
+  }
+});
+</script>
+
+</body>
+</html>

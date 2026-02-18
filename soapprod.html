@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - PureGlow Soaps</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="soapprod.css">
+</head>
+<body>
+  <section id="products" class="products reveal" aria-labelledby="products-title">
+    <div class="container">
+      <h1 class="section-title">Our Handcrafted Soaps</h1>
+      <p class="section-subtitle">Discover natural luxury for every skin type</p>
+      
+      <!-- Filters -->
+      <div class="filters" role="tablist">
+        <button class="filter-btn active" data-category="all" aria-selected="true" tabindex="0">All</button>
+        <button class="filter-btn" data-category="lavender" tabindex="-1">Lavender</button>
+        <button class="filter-btn" data-category="oatmeal" tabindex="-1">Oatmeal</button>
+        <button class="filter-btn" data-category="charcoal" tabindex="-1">Charcoal</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" role="grid" aria-label="Soap products">
+        <!-- Cards populated by JS -->
+      </div>
+
+      <!-- Cart Counter -->
+      <div class="cart-summary">
+        Cart: <span id="cart-count">0</span> items
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick View Modal -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">×</button>
+      <img id="modal-img" alt="" loading="lazy">
+      <div class="modal-details">
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <div class="modal-price"></div>
+        <button id="modal-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="soapprod.js"></script>
+</body>
+</html>
